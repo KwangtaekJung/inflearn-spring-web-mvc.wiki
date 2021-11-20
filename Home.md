@@ -1,4 +1,7 @@
 # 스프링 웹 MVC
+- 출처
+  - https://www.inflearn.com/course/%EC%9B%B9-mvc
+  - 백기선
 
 ## 교육과정
 
