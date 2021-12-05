@@ -1,4 +1,4 @@
-## HTTP 메시지 컨버터 1부: 개요
+## 25. HTTP 메시지 컨버터 1부: 개요
 - https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/servlet/config/annotation/WebMvcConfigurer.html#configureMessageConverters-java.util.List
 - https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/servlet/config/annotation/WebMvcConfigurer.html#extendMessageConverters-java.util.List
 
